@@ -5,11 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#050611">
-  <meta name="description" content="Import or record audio and video, organize playlists, and add your voice with Voice-over. Save mixes, export media, and play offline with optional private iCloud sync.">
-  <title>Playlist Studio: Audio & Video</title>
+  <meta name="description" content="Playlist Studio brings YouTube links, imported audio files, and personal recordings together in one simple library.">
+  <title>Playlist Studio: Music Hub</title>
 
-  <link rel="icon" type="image/png" href="StudioMark.png">
-  <link rel="apple-touch-icon" href="StudioMark.png">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23ff2d8d'/%3E%3Cstop offset='.52' stop-color='%23a53cff'/%3E%3Cstop offset='1' stop-color='%2300a9ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%23090b20'/%3E%3Cpath d='M26 17v29a7 7 0 1 1-4-6.3V22l27-6v24a7 7 0 1 1-4-6.3V12z' fill='url(%23g)'/%3E%3Ccircle cx='10' cy='22' r='2.5' fill='%23ff2d8d'/%3E%3Ccircle cx='10' cy='31' r='2.5' fill='%23a53cff'/%3E%3Ccircle cx='10' cy='40' r='2.5' fill='%2300a9ff'/%3E%3C/svg%3E">
 
   <style>
     :root {
@@ -297,7 +296,6 @@
       width: min(65vw, 320px);
       height: min(65vw, 320px);
       object-fit: contain;
-      border-radius: 22%;
       filter: drop-shadow(0 25px 40px rgba(0, 0, 0, 0.45));
     }
 
@@ -702,7 +700,7 @@
   <header class="site-header">
     <nav class="nav" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Playlist Studio home">
-        <img src="StudioMark.png?v=your-media-70" alt="" width="38" height="38" style="border-radius:9px">
+        <img src="StudioMark.png" alt="" width="38" height="38">
         <span>Playlist Studio</span>
       </a>
 
@@ -718,17 +716,16 @@
   <main id="main">
     <section id="top" class="shell hero" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow">Audio · Video · Voice-over</p>
+        <p class="eyebrow">YouTube links · Imports · Recordings</p>
 
         <h1 id="hero-title">
-          Playlist Studio. <span class="gradient-text">Audio & Video.</span>
+          Your Music. <span class="gradient-text">One Place.</span>
         </h1>
 
         <p class="hero-copy">
-          Create playlists for every moment. 
-          Mix audio, video, and recordings your way. 
-          Import audio from Files, add compatible videos from Files or Gallery, or record your own audio and video. 
-          Add your voice with Voice-over and enjoy locally saved media offline.
+          Create personal playlists with music from different sources.
+          Add YouTube links, import audio files, or make your own recordings,
+          then organize everything in one simple Library.
         </p>
 
         <div class="hero-actions">
@@ -739,8 +736,8 @@
 
       <div class="hero-art" aria-label="Playlist Studio app icon">
         <img
-          src="StudioMark.png?v=your-media-70"
-          alt="Playlist Studio app icon: two white rounded cards and a white Play symbol on a pink, purple, and blue gradient"
+          src="StudioMark.png"
+          alt="Playlist Studio colorful music note logo"
           width="320"
           height="320"
         >
@@ -750,81 +747,107 @@
     <section id="features" class="section alt" aria-labelledby="features-title">
       <div class="shell">
         <div class="section-heading">
-          <p class="eyebrow">Organize. Add your voice. Press play.</p>
-          <h2 id="features-title">Playlists, made personal.</h2>
-          <p>Import media, record a voice-over, and keep the finished mix alongside the original. Simple controls, local processing, and playlists for every moment.</p>
+          <p class="eyebrow">Create your mix. Press play.</p>
+          <h2 id="features-title">A personal library built your way.</h2>
+
+          <p>
+            Bring your sources together, keep playlists organized,
+            and play local audio in the background.
+          </p>
         </div>
+
         <div class="feature-grid">
           <article class="card">
+            <div class="card-icon source-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+            <h3>Add YouTube links</h3>
+
+            <p>
+              Verify eligible videos, then save the link with its original YouTube title
+              directly to your playlists.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon source-icon source-icon-import" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v12m-4.5-4.5L12 15l4.5-4.5M4 12.5V21h16v-8.5"/></svg></div>
+            <h3>Import audio files</h3>
+
+            <p>
+              Choose audio from Files. Processing happens on your device
+              and the imported copy stays in the app’s private storage.
+            </p>
+          </article>
+
+          <article class="card">
             <div class="card-icon source-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="9" y="2.5" width="6" height="11.5" rx="3" fill="currentColor" stroke="none"/><path d="M6.5 10.5v1a5.5 5.5 0 0 0 11 0v-1M12 17v4m-3.2 0h6.4"/></svg></div>
-            <h3>Add your voice</h3>
-            <p>Choose Library, Files, Gallery, or Record Video to start. Add your voice while audio or video plays, then adjust Voice and Original independently. Save a separate mix without replacing the source.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon source-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 10v4m4-8v12m5-16v20m5-16v12m4-8v4"/></svg></div>
-            <h3>Import audio from Files</h3>
-            <p>Choose audio from Files. Compatible audio is copied without re-encoding; conversion to M4A/AAC happens locally only when needed for compatibility.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon source-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4z" fill="currentColor" stroke="none"/></svg></div>
-            <h3>Import or record video</h3>
-            <p>Choose <strong>Import Video from Files</strong> or <strong>Import Video from Gallery</strong>, or use <strong>Record Video</strong> to open the native camera. Review your take with Retake or Use Video. Compatible imported videos are copied without re-encoding.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon source-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="9" y="2.5" width="6" height="11.5" rx="3"/><path d="M6.5 10.5v1a5.5 5.5 0 0 0 11 0v-1M12 17v4m-3.2 0h6.4"/></svg></div>
             <h3>Make recordings</h3>
-            <p>Choose <strong>Record Audio</strong> to record with microphone permission and save to Library or a playlist. Choose <strong>Voice-over</strong> to record your voice over audio or video.</p>
+
+            <p>
+              Record personal audio with your permission and place it
+              directly into your library and playlists.
+            </p>
           </article>
+
           <article class="card">
-            <div class="card-icon source-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="3" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="3" cy="18" r="1" fill="currentColor" stroke="none"/></svg></div>
+            <div class="card-icon" aria-hidden="true">≡</div>
             <h3>Organize simply</h3>
-            <p>Create unlimited playlists. New items appear first by default; your chosen sort or manual order is remembered. Search, rename, group by category, and move items between playlists. Repeat a favorite or let the playlist start over after the last item.</p>
+
+            <p>
+              Search, reorder, and move songs between playlists.
+              Rename imported files and recordings. Play a full playlist whenever you are ready.
+            </p>
           </article>
+
           <article class="card">
-            <div class="card-icon source-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 15V2m-4 4 4-4 4 4M7 10H4v11h16V10h-3"/></svg></div>
-            <h3>Export saved media</h3>
-            <p>Export from Library or playlist item menus. Save to Files or share with the native iOS share sheet. Saved items keep their existing file format and are copied without reconversion.</p>
+            <div class="card-icon" aria-hidden="true">♫</div>
+            <h3>Keep local audio playing</h3>
+
+            <p>
+              Imported files and personal recordings can continue
+              in the background and from the Lock Screen.
+            </p>
           </article>
+
           <article class="card">
-            <div class="card-icon source-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="2" y="12" width="5" height="9" rx="2"/><rect x="17" y="12" width="5" height="9" rx="2"/></svg></div>
-            <h3>Keep media playing</h3>
-            <p>Local audio, recordings, and the sound from local videos can continue in the background with Lock Screen controls. Compatible videos support Picture in Picture on supported devices.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon source-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="m10 8 6 4-6 4z" fill="currentColor" stroke="none"/></svg></div>
-            <h3>Create and play offline</h3>
-            <p>Record audio or video, create Voice-over mixes, organize playlists, and play locally saved media without internet. Cloud-only media must be downloaded before use.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon source-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 12c-3-5-9-5-9 0s6 5 9 0 9-5 9 0-6 5-9 0z"/></svg></div>
-            <h3>Lifetime Pro</h3>
-            <p>Start with <strong>25 Library items</strong> and <strong>10 successful Voice-over exports</strong>. The limits are independent. Lifetime Pro removes both with one purchase. No subscription.</p>
+            <div class="card-icon" aria-hidden="true">∞</div>
+            <h3>One-time unlock</h3>
+
+            <p>
+              The free Library holds up to 50 songs. Unlock Unlimited Library
+              with one in-app purchase. No registration and no subscription.
+            </p>
           </article>
         </div>
+
         <article class="card icloud-panel" aria-labelledby="icloud-title">
           <p class="eyebrow">Optional iCloud sync</p>
           <h3 id="icloud-title">Your library, ready for your next device.</h3>
-          <p>Keep your playlists, imported media, recordings, and saved Voice-over mixes in your private iCloud storage. Sync is off on first use unless your previously saved choice is on. Enable it when you want to sync your Library and use iCloud storage. You can change it in <strong>Settings &gt; iCloud Library</strong>.</p>
-          <p>After reinstalling or changing devices, sign in to the same iCloud account. If your last saved choice was on, previously synced data downloads while the app is open and connected. If it was off, it stays off until you enable it. Only data and choices that finished syncing can be restored.</p>
-          <p>The cloud next to Settings opens <strong>iCloud Library</strong>. A blue cloud means sync is on; it is filled when the app has confirmed all current changes are synced. A gray crossed cloud means sync is off. Open iCloud Library to check progress or resolve a sync issue.</p>
-          <p>Editable Voice-over sessions in <strong>Recent Sessions</strong> stay on this device. They are not included in iCloud Library; only mixes saved to Library sync.</p>
-          <p>Sync needs internet and available iCloud storage. It may continue briefly after you leave the app, and iOS may allow later background runs. These opportunities are not continuous or guaranteed.</p>
+          <p>Keep your playlists, imported audio, and recordings in your private iCloud storage. Sync is on by default unless your previously saved choice is off. Your sync choice is saved in iCloud so it can be remembered after reinstalling or changing devices with the same iCloud account. You can change it anytime in <strong>Settings &gt; iCloud Library</strong>. A local copy of imported audio and recordings stays available offline.</p>
+          <p>After reinstalling or changing devices, sign in to the same iCloud account. If your last saved sync choice was on, your synced library downloads automatically while Playlist Studio is open. If it was off, it stays off until you enable it. Only data and sync choices that reached iCloud can be restored. This uses your iCloud storage and requires an internet connection. YouTube entries sync their links; YouTube playback still requires an internet connection.</p>
+          <p>The iCloud button next to Settings opens <strong>iCloud Library</strong>. A green cloud indicates successful sync. A red crossed cloud means sync is off; a red cloud with an exclamation mark means the sync state needs checking.</p>
         </article>
+
         <div class="truth-panel">
           <article class="card">
-            <h3>Your files stay yours</h3>
-            <p>Your imported media, recordings, saved Voice-over mixes, and playlists are stored on your device. Imports, recordings, and Voice-over processing happen locally. When iCloud sync is enabled and available, they also sync to your private iCloud storage.</p>
+            <h3>Designed with privacy in mind</h3>
+
             <ul class="check-list">
-              <li>No separate app account</li>
-              <li>No ads, tracking, or usage analytics in the app</li>
-              <li>Local processing and storage on your device</li>
+              <li>No Playlist Studio account</li>
+              <li>No developer analytics or tracking SDK</li>
+              <li>No ads served by Playlist Studio</li>
+              <li>Your library and audio are stored locally on your device</li>
               <li>Optional sync to your private iCloud storage</li>
             </ul>
           </article>
+
           <article class="card">
-            <h3>Works offline</h3>
-            <p>Import media available on your device, record audio or video, create Voice-over mixes, organize playlists, and play locally saved audio and video without an internet connection.</p>
-            <p style="margin-top:14px">Syncing with iCloud and purchasing or restoring Lifetime Pro require internet. Media stored only in Files providers or iCloud Photos must first be downloaded.</p>
+            <h3>About YouTube playback</h3>
+
+            <p>
+              YouTube playback requires an internet connection and a visible
+              player. Background playback is available for local audio, but not
+              for YouTube videos. Some videos must open in the YouTube app or
+              website because of YouTube or uploader restrictions.
+            </p>
           </article>
         </div>
       </div>
@@ -860,92 +883,96 @@
 
         <div class="faq">
           <details open>
-            <summary>What can I add to my Library?</summary>
-            <p>Use <strong>Import Audio</strong> or <strong>Record Audio</strong> for audio. Use <strong>Import Video from Files</strong>, <strong>Import Video from Gallery</strong>, or <strong>Record Video</strong> for video. Voice-over mixes saved with Save Mix or Save &amp; Close also appear in Library. In playlists, <strong>Add from Library</strong> appears first when Library has items not already in that playlist.</p>
+            <summary>Why does a YouTube video open outside the app?</summary>
+
+            <p>
+              The uploader may have disabled embedded playback, the video may
+              be marked as made for kids, or YouTube may otherwise restrict the
+              video. In those cases, Playlist Studio offers to open the official
+              YouTube app or website.
+            </p>
           </details>
+
           <details>
-            <summary>How do I start a Voice-over?</summary>
-            <p>Tap the magenta microphone on the home screen or choose <strong>Voice-over</strong> in Library or a playlist. Choose <strong>Library</strong>, <strong>Files</strong>, <strong>Gallery</strong>, or <strong>Record Video</strong> as your source. A confirmed camera video opens directly in Studio. Tap the microphone to record your voice while the source plays, and tap Stop to finish. After recording, adjust <strong>Voice</strong> and <strong>Original</strong> independently and use their mute controls. Use headphones to avoid capturing the source sound again through the microphone.</p>
+            <summary>Why does YouTube playback stop in the background?</summary>
+
+            <p>
+              YouTube playback uses the official embedded player and stops when
+              the app is no longer visible. Return to Playlist Studio to resume
+              it. Imported audio files and personal recordings can continue
+              playing in the background.
+            </p>
           </details>
+
           <details>
-            <summary>Will Voice-over replace my original?</summary>
-            <p>No. Studio works with its own copy of the source and saves the finished mix as a separate Library item. Existing original items remain in Library. If you started from a playlist, the saved mix is also added to that playlist while it still exists. Importing a source directly into Studio does not automatically add that original to Library.</p>
+            <summary>Does Playlist Studio download YouTube audio or video?</summary>
+
+            <p>
+              No. Playlist Studio saves the link and uses YouTube’s official
+              player. It does not download, convert, extract, or create offline
+              copies of YouTube content.
+            </p>
           </details>
+
           <details>
-            <summary>What is the difference between Save Mix, Save &amp; Close, and Export?</summary>
-            <p><strong>Save Mix</strong> and <strong>Save &amp; Close</strong> add or update the finished mix in Library and its originating playlist if that playlist still exists. Both keep the editable session in <strong>Recent Sessions</strong> on this device. Save &amp; Close then closes the editor, only after saving succeeds. Saving does not use a free export. <strong>Export</strong> creates a separate file with the current settings and opens the share sheet; it does not save pending edits to Library or clear the Close warning.</p>
+            <summary>How do I restore Unlimited Library?</summary>
+
+            <p>
+              Open the Unlimited Library screen and choose
+              <strong>Restore Purchases</strong>. Use the same Apple ID that
+              made the original purchase. The purchase is non-consumable
+              and does not renew.
+            </p>
           </details>
+
           <details>
-            <summary>How do I record a video?</summary>
-            <p>Open the + menu in Library or a playlist and choose <strong>Record Video</strong>. Allow camera and microphone access, record with the native iOS camera, then choose <strong>Use Video</strong> to add the take or <strong>Retake</strong> to film again. Confirmed videos are added to Library and the playlist you started from. In Voice-over, choose <strong>Record Video</strong> on the source screen to open the confirmed video directly in the editor; that original is not automatically added to Library. Cancel adds nothing. Record Video requires an available device camera. The app does not automatically save recordings to Photos.</p>
+            <summary>Where are my songs and playlists stored?</summary>
+
+            <p>
+              Your playlist data, imported copies, and recordings are stored
+              in Playlist Studio’s private app storage on your device. When
+              <strong>Sync with iCloud</strong> is enabled and iCloud is available, your
+              library also syncs to your private iCloud storage. Sync starts on unless
+              your previously saved choice is off. Appearance and playback preferences
+              remain local. Deleting the app normally removes its local container;
+              completed iCloud copies remain available for restoration with the same
+              account when sync is enabled.
+            </p>
           </details>
-          <details>
-            <summary>What happens if I close with unsaved Voice-over changes?</summary>
-            <p>The app offers <strong>Save &amp; Close</strong>, <strong>Discard Changes</strong>, and <strong>Keep Editing</strong>. Save &amp; Close uses the same Library save as Save Mix and closes only on success. A failed or cancelled save, or a full free Library, leaves the editor open. Discarding keeps previously saved sessions, Library mixes, and exported files. Exporting alone does not save your edits, so the warning may still appear afterward. A voice recording is required to save a mix; choose Keep Editing if you have not recorded one yet.</p>
-          </details>
-          <details>
-            <summary>How do I export an item from Library or a playlist?</summary>
-            <p>Open the item menu and choose <strong>Export</strong>. Save to Files or choose another destination in the native iOS share sheet. This exports the last saved file without reconverting it. Exporting a Voice-over mix uses the same free allowance as exporting from Studio; ordinary audio, video, and recording exports do not use that allowance.</p>
-          </details>
-          <details>
-            <summary>What is included for free?</summary>
-            <p>Create unlimited playlists, keep up to <strong>25 current items in Library</strong>, and complete <strong>10 Voice-over exports</strong> on this device. Library items include imported media, recordings, and saved mixes. The limits are independent: after 10 exports you can still use Library within its limit; at 25 Library items you can still use any remaining Studio exports. Lifetime Pro removes both limits through a one-time purchase, subject to device storage and normal technical limits.</p>
-          </details>
-          <details>
-            <summary>What counts toward the 10 free Voice-over exports?</summary>
-            <p>A successful Voice-over export from Studio, Library, or a playlist counts once when the system confirms completion. A further export of the same mix also counts. Previewing or saving a mix to Library, cancelling a share, or a failed export does not count. Deleting a mix does not reset the count. Export usage is stored locally and is separate from iCloud Library.</p>
-          </details>
-          <details>
-            <summary>How do I restore Lifetime Pro?</summary>
-            <p>Open <strong>Settings &gt; Lifetime Pro</strong> and choose <strong>Restore Purchases</strong>, using the same Apple Account that made the purchase and an internet connection. This one-time purchase does not renew. Restoring the purchase is separate from restoring your files through iCloud.</p>
-          </details>
-          <details>
-            <summary>Can I import from Gallery without giving access to all my videos?</summary>
-            <p>Yes. <strong>Import Video from Gallery</strong> opens Apple’s system picker and gives Playlist Studio access to the videos you select. The app does not request access to your entire photo library. A video stored only in iCloud Photos may need to download first.</p>
-          </details>
-          <details>
-            <summary>Does Playlist Studio work without internet?</summary>
-            <p>Yes. Import media already available on your device, record audio or video, create Voice-over mixes, organize playlists, and play locally saved media offline. iCloud sync and purchasing or restoring Lifetime Pro need internet. Media stored only with a cloud provider or in iCloud Photos must first be downloaded. An export destination may also require a connection.</p>
-          </details>
-          <details>
-            <summary>Which video files can I import?</summary>
-            <p>Compatible MP4, MOV, and M4V files from Files or Gallery. Playback depends on the file’s codec and support on your device. Imported video is copied into private app storage without re-encoding. Protected or unsupported files cannot be imported.</p>
-          </details>
-          <details>
-            <summary>Can audio and video play in the background?</summary>
-            <p>Local audio, recordings, saved mixes, and the sound from local videos can continue playing in the background with Lock Screen controls. Compatible videos support Picture in Picture in the regular player on supported devices. Voice-over recording is separate: it stops when the app becomes inactive, and Studio preview does not use Picture in Picture.</p>
-          </details>
-          <details>
-            <summary>How does Repeat work?</summary>
-            <p>Playlists start over after the last item. You can also repeat the current audio, video, recording, or saved Voice-over mix. A playlist or Library with a single item repeats it automatically.</p>
-          </details>
-          <details>
-            <summary>Where are my files and sessions stored?</summary>
-            <p>Imported copies, recordings, saved Voice-over mixes, playlists, and editable Studio sessions are stored on your device. With <strong>Sync with iCloud</strong> enabled and available, Library items and playlists also sync to private iCloud storage. <strong>Recent Sessions</strong>, appearance and playback preferences, and the free export count remain local. An editable session is separate from its saved Library mix.</p>
-          </details>
+
           <details>
             <summary>What does the iCloud button mean?</summary>
-            <p>Tap the cloud next to Settings to open <strong>iCloud Library</strong>. Blue means sync is on; a filled blue cloud means the app has confirmed all known current changes are synced. A gray crossed cloud means sync is off. Check the status inside iCloud Library for connection and transfer details.</p>
+            <p>Tap the cloud next to Settings to open <strong>iCloud Library</strong>. A green cloud means synchronization has succeeded. A red crossed cloud means sync is off. A red cloud with an exclamation mark means the app is still checking iCloud or synchronization needs attention; open iCloud Library to see the current status.</p>
           </details>
+
           <details>
             <summary>How do I enable iCloud sync?</summary>
-            <p>Sync is off on first use unless your previously saved choice is on. Enable it when you want to sync your Library and use iCloud storage. Tap the cloud next to Settings, or choose <strong>Settings &gt; iCloud Library</strong>, and use <strong>Sync with iCloud</strong>. Sign in to iCloud on your device and make sure enough iCloud storage is available. Check progress or choose <strong>Sync Now</strong> on that screen.</p>
+            <p>iCloud sync is on by default unless your previously saved choice is off. To change it, tap the iCloud button next to Settings, or choose <strong>Settings &gt; iCloud Library</strong>, and use the <strong>Sync with iCloud</strong> switch. Sign in to iCloud in your device settings and make sure enough iCloud storage is available. Sync runs while Playlist Studio is active; check its status or choose <strong>Sync Now</strong> on the same screen.</p>
           </details>
+
           <details>
-            <summary>How do I restore my Library after reinstalling or changing devices?</summary>
-            <p>Sign in to the same iCloud account and open Playlist Studio while connected. The app restores your last saved sync choice. If it was on, previously synced media, recordings, saved Voice-over mixes, and playlists download automatically; if it was off, enable <strong>Sync with iCloud</strong> when you want to restore. Only data and choices that reached iCloud can be restored. Editable <strong>Recent Sessions</strong> are not included. If iCloud is unavailable, local files remain available and transfers wait.</p>
+            <summary>How do I restore my library after reinstalling or changing devices?</summary>
+            <p>Sign in to the same iCloud account and open Playlist Studio. The app restores your last sync choice saved in iCloud. If it was on, previously synced songs, audio, and playlists download automatically while the app is open and connected. If it was off, it stays off; enable <strong>Sync with iCloud</strong> in <strong>iCloud Library</strong> when you want to restore your library. You can restore only data and sync choices that reached iCloud before you removed the app or changed devices. If iCloud is temporarily unavailable, your local library remains available and library transfers wait. Restoring an Unlimited Library purchase is a separate action through <strong>Restore Purchases</strong>.</p>
           </details>
+
           <details>
             <summary>What happens if I turn iCloud sync off?</summary>
-            <p>Library transfers stop, while local data and existing iCloud copies are kept. Your choice is saved separately in your private iCloud database, even while Library sync is off, so it can be remembered after reinstalling or changing devices. A changed choice must reach iCloud first. New changes wait until sync is enabled again; deletions also sync while enabled. iCloud sync does not provide a version history.</p>
+            <p>Library transfers stop, while your local library and existing iCloud copies are kept. Your sync choice is saved separately in iCloud, even while library sync is off, so the app can remember it after reinstalling or changing devices. A changed choice must reach iCloud before it can be restored elsewhere. New library changes remain on this device until you enable sync again. When sync is enabled, deletions also sync across devices. iCloud sync does not provide a version history or a way to undo synced deletions.</p>
           </details>
-          <details>
-            <summary>Does syncing continue after I leave the app?</summary>
-            <p>Sync may continue for a limited time after you leave the app or lock your device. iOS may also schedule later background opportunities, depending on system conditions. These runs are not continuous or guaranteed. Interrupted sync resumes when you return or iOS allows another run; an incomplete file may need to be transferred again.</p>
-          </details>
+
           <details>
             <summary>How do I delete my data?</summary>
-            <p>Delete items and playlists inside the app. Library deletions also sync while iCloud sync is enabled and available. Deleting a saved Voice-over mix or its Library source removes associated sessions from <strong>Recent Sessions</strong>; their local source and voice copies are cleaned up the next time you open Voice-over. A session already open in Studio is kept while you work. You can also choose <strong>Delete Session</strong> in Recent Sessions. Removing an item only from a playlist keeps its session. Other Library items, exported files, and the completed export count are unchanged. If cleanup fails, use <strong>Retry Cleanup</strong> or reopen Voice-over. Deleting the app removes its local container but does not delete completed iCloud copies. Manage iCloud storage and device backups separately in Apple’s settings.</p>
+
+            <p>
+              Delete individual songs or playlists inside the app. To remove
+              the entire local library, delete Playlist Studio from the device.
+              Deletions made in the app also sync while iCloud sync is enabled.
+              Uninstalling alone does not delete completed iCloud copies. Manage
+              the app’s iCloud storage and any device backups in Apple’s settings.
+              You can also revoke microphone access in System Settings and
+              turn off <strong>Enable YouTube Services</strong> on Playlist
+              Studio’s Privacy screen.
+            </p>
           </details>
         </div>
       </div>
@@ -954,18 +981,18 @@
     <section id="privacy" class="section alt" aria-labelledby="privacy-title">
       <div class="shell legal-layout">
         <div class="sticky-intro">
-          <p class="eyebrow">Last updated November 24, 2026</p>
+          <p class="eyebrow">Last updated November 12, 2026</p>
           <h2 id="privacy-title">Privacy Policy</h2>
 
           <p>
-            This policy explains how Playlist Studio: Audio & Video
+            This policy explains how Playlist Studio: Music Hub
             and this website handle information.
           </p>
 
           <div class="legal-nav" aria-label="Privacy policy contents">
             <a href="#privacy-summary">Summary</a>
             <a href="#privacy-data">Data</a>
-            <a href="#privacy-offline">Offline</a>
+            <a href="#privacy-youtube">YouTube</a>
             <a href="#privacy-apple">Apple</a>
             <a href="#privacy-icloud">iCloud</a>
             <a href="#privacy-control">Your controls</a>
@@ -974,21 +1001,13 @@
         </div>
 
         <article class="legal-copy">
-          <div class="notice" aria-labelledby="privacy-local-title">
-            <h3 id="privacy-local-title" style="margin-top:0">Your files stay yours</h3>
-            <p>Your imported media, recordings, saved Voice-over mixes, and playlists are stored on your device. Imports, recordings, and Voice-over processing happen locally. When Sync with iCloud is enabled and available, your Library and files also sync to your private iCloud storage.</p>
-            <p><strong>No ads, tracking, or usage analytics in the app. No separate app account is required.</strong></p>
-            <h4 id="privacy-offline">Works offline</h4>
-            <p>Import media available on your device, record audio or video, create Voice-over mixes, organize playlists, and play locally saved audio and video without an internet connection. Syncing with iCloud and purchasing or restoring Lifetime Pro require internet. Media stored only in Files providers or iCloud Photos must first be downloaded.</p>
-          </div>
-
           <h3 id="privacy-summary">
             1. About this Privacy Policy
           </h3>
 
           <p>
             Playlist Studio is provided by Octavian Petrescu.
-            This policy covers the Playlist Studio: Audio & Video app for iPhone and
+            This policy covers the Playlist Studio: Music Hub app for iPhone and
             iPad, this support website, and support communications.
           </p>
 
@@ -999,43 +1018,58 @@
             </a>.
           </p>
 
-
+          <div class="notice">
+            <strong>At a glance:</strong> No account is required. Your library,
+            imported audio, and recordings are stored locally on your device.
+            iCloud sync also saves your library to your private iCloud storage
+            when enabled and available. It is on by default unless your previously
+            saved choice is off. You can turn it on or off in iCloud Library;
+            your sync choice is saved separately in iCloud for future installations.
+            Playlist Studio does not use developer-operated analytics or tracking.
+            Some features use third-party services, including YouTube and Apple, as explained below.
+          </div>
 
           <h3 id="privacy-data">
             2. Information processed on your device
           </h3>
 
           <p>
-            The following information may be created, selected, or stored locally on your device:
+            The following information may be created, selected, or stored
+            locally in the app’s private container:
           </p>
 
           <ul>
             <li>
-              playlist names, file titles, playlist order, search and library
+              playlist names, song titles, playlist order, search and library
               organization;
             </li>
 
             <li>
-              audio and video files you import and local copies created by the app;
+              YouTube URLs or video identifiers and the original titles retrieved from YouTube;
             </li>
 
             <li>
-              audio and video recordings, Voice-over source copies, voice takes, editable sessions, and finished mixes you create in the app;
+              audio files you import and local copies created by the app;
             </li>
 
             <li>
-              app preferences, including appearance, playback, and your iCloud sync choice; and
+              audio recordings you make in the app;
             </li>
 
             <li>
-              local purchase entitlement status needed to unlock Lifetime Pro, and
-              the completed Voice-over export count stored in device Keychain storage and in a private local recovery copy excluded from device backups.
+              app preferences, including your YouTube Services choice;
+              and
+            </li>
+
+            <li>
+              local purchase entitlement status needed to unlock Unlimited
+              Library.
             </li>
           </ul>
 
           <p>
             This local information is used to provide the library, playlist,
-            playback, recording, Voice-over, import, export, and purchase features you request.
+            playback, recording, import, and purchase features you request.
             We do not operate a server that receives a copy of your library.
           </p>
 
@@ -1045,38 +1079,120 @@
             You choose files through Apple’s system file picker. Playlist Studio
             accesses only the items you select. Selected audio may be converted
             on the device to M4A/AAC and copied into the app’s private storage
-            so it can be organized and played. Compatible imported video is copied without re-encoding and played with Apple’s native player. The app does not scan unrelated files.
+            so it can be organized and played. The app does not scan unrelated
+            files.
           </p>
 
-          <h4>Gallery</h4>
-          <p><strong>Import Video from Gallery</strong> uses Apple’s system picker. Playlist Studio receives only the videos you select; it does not request broad access to your photo library or scan unrelated photos and videos. The system may need to download a selected video from iCloud Photos before importing it.</p>
+          <h4>Microphone</h4>
 
-          <h4>Voice-over and exports</h4>
-          <p>Voice-over records your voice alongside selected audio or video using local processing. Studio keeps a separate source copy, voice take, timing information, and mix settings so the session can be edited later. <strong>Save Mix</strong> and <strong>Save &amp; Close</strong> save or update a separate mix in Library and its existing originating playlist, while retaining the editable session in <strong>Recent Sessions</strong>. Save &amp; Close leaves the editor only after successful saving. Export creates a separate destination file and does not save pending edits. Editable Recent Sessions remain on this device and are not included in iCloud Library.</p>
-          <p>When you export, the app prepares a local file and opens the native iOS share sheet. Exporting an item from Library or a playlist copies its last saved file without reconversion; exporting from Studio renders the current mix. The file is sent to the destination you choose. Any receiving app, service, or cloud provider handles that copy under its own terms and privacy policy. A temporary export copy is removed after sharing is dismissed; destination copies are outside the app’s control.</p>
-
-          <h4>Free Voice-over export usage</h4>
-          <p>A count of completed Voice-over exports is stored on this device in Keychain and in a private local recovery copy excluded from device backups. These records apply the 10-export free allowance, are separate from Library items and editable sessions, and are not reset when you delete a Library mix or a session. Cancelled and failed exports do not count. The count is not used for tracking or analytics and is not synced through iCloud Library. Keychain storage may be retained by the operating system separately from the app’s local container.</p>
-
-          <h4>Camera and microphone</h4>
-          <p>The camera is accessed only with your permission when you choose <strong>Record Video</strong> in Library, a playlist, or the Voice-over source chooser. Microphone permission is used for <strong>Record Audio</strong>, video with sound, and Voice-over takes. Capture and processing take place locally. Only a camera video you confirm is copied into Library or a Studio source, according to where you started; the app does not automatically save recordings to your photo library. Saved Library videos and mixes also sync to your private iCloud storage when enabled and available. Cancel does not add a Library item or Studio session. You can deny or revoke camera or microphone access in device Settings; importing and playing existing media remain available.</p>
+          <p>
+            Playlist Studio requests microphone permission only when you use
+            the recording feature. Audio is captured, processed, and stored
+            locally. You can deny or revoke access at any time in System
+            Settings. If permission is denied, recording will not work, but
+            the rest of the app remains available.
+          </p>
 
           <h4>Background audio and media controls</h4>
 
           <p>
-            For local media playback, including the sound from local videos,
-            Playlist Studio may provide title,
+            For local audio playback, Playlist Studio may provide title,
             playback status, progress, and artwork to Apple’s system media
             services so that Lock Screen, Control Center, headset, and vehicle
             controls can work. This processing occurs through iOS or iPadOS.
           </p>
 
-          <h3 id="privacy-apple">
-            3. Apple services and in-app purchases
+          <h3 id="privacy-youtube">
+            3. YouTube API Services and embedded playback
           </h3>
 
           <p>
-            Lifetime Pro is a non-consumable in-app purchase processed
+            Playlist Studio uses YouTube API Services. By using the app’s
+            YouTube features, you also agree to the
+            <a
+              href="https://www.youtube.com/static?template=terms"
+              rel="noopener noreferrer"
+            >
+              YouTube Terms of Service
+            </a>.
+            Google’s handling of information is described in the
+            <a
+              href="https://policies.google.com/privacy"
+              rel="noopener noreferrer"
+            >
+              Google Privacy Policy
+            </a>.
+            You may also review the
+            <a
+              href="https://developers.google.com/youtube/terms/api-services-terms-of-service"
+              rel="noopener noreferrer"
+            >
+              YouTube API Services Terms of Service
+            </a>.
+          </p>
+
+          <h4>Information sent to and received from YouTube</h4>
+
+          <p>
+            Only after you enable YouTube Services, Playlist Studio sends a
+            video identifier to the YouTube Data API when it needs to verify a
+            link. The app retrieves the original video title, thumbnail,
+            category, embedding status, and whether the video is marked as made
+            for kids. It uses this information to show you the video being
+            added, warn about unexpected content, and determine whether
+            in-app playback is permitted.
+          </p>
+
+          <p>
+            The original title is displayed before you add the link and stored locally when you save it. Playlist Studio attempts to refresh the stored title through the YouTube Data API from day 25. If the stored title reaches 30 days without a successful refresh, the app replaces it with a generic label until a refresh succeeds. Thumbnails are displayed temporarily during verification and are not saved to your library.
+          </p>
+
+          <p>
+            When you play a saved YouTube link in the app, Playlist Studio loads
+            YouTube’s official IFrame Player in Privacy Enhanced Mode inside a
+            web view. Google or YouTube may receive information normally
+            involved in an internet, API, or embedded-player request, including
+            your IP address, device or browser characteristics, app or request
+            identifiers, local storage or cookie information, video identifiers,
+            and player interactions or playback information. Privacy Enhanced
+            Mode prevents a view in Playlist Studio from being used to
+            personalize your YouTube experience or advertising outside the app.
+            YouTube may still show non-personalized advertising, branding,
+            recommendations, or other content in the player under its policies.
+          </p>
+
+          <p>
+            Playlist Studio does not use Google or YouTube OAuth, does not ask
+            you to sign in to a Google account, and does not access your Google
+            profile, subscriptions, watch history, private videos, or other
+            authorized account data.
+          </p>
+
+          <h4>Consent and control</h4>
+
+          <p>
+            Before the app makes its first YouTube Data API request or loads the
+            embedded player, it presents the YouTube Services consent screen.
+            You can withdraw that permission at any time by turning off
+            <strong>Enable YouTube Services</strong> on the Privacy screen.
+            When disabled, Playlist Studio makes no new YouTube Data API or
+            embedded-player requests. Saved YouTube links remain stored locally
+            and can still be opened in the official YouTube app or website.
+          </p>
+
+          <p>
+            Playlist Studio does not download, convert, extract audio from,
+            or cache YouTube content for offline playback. Video availability
+            and playback are controlled by YouTube, the uploader, your region,
+            network conditions, and applicable YouTube restrictions.
+          </p>
+
+          <h3 id="privacy-apple">
+            4. Apple services and in-app purchases
+          </h3>
+
+          <p>
+            Unlimited Library is a non-consumable in-app purchase processed
             by Apple through StoreKit. Apple may process your Apple ID, payment
             information, transaction details, device information, storefront,
             and purchase history under the
@@ -1098,14 +1214,12 @@
           </p>
 
           <h4 id="privacy-icloud">iCloud Library</h4>
-          <p>When sync is enabled and available, Library data, imported media, recordings, saved Voice-over mixes, and playlists sync to your private iCloud database, associated with the iCloud account signed in on your device. This uses your iCloud storage and requires an internet connection. A local copy remains available for offline playback. Editable Recent Sessions and free export usage are not included in iCloud Library.</p>
-          <p>After reinstalling or changing devices, sign in to the same iCloud account. The app restores your last sync choice saved in iCloud: if it was on, your synced Library downloads automatically while the app is open; if it was off, it stays off until you enable it in Settings &gt; iCloud Library. Only changes that finished syncing can be restored.</p>
-          <p>Sync with iCloud is optional and off on first use unless your previously saved choice is on. Enable it when you want to sync your Library and use iCloud storage. Your sync choice is stored separately in your private iCloud database, including when library sync is off, so it can be remembered after reinstalling or changing devices. A changed choice must reach iCloud before it can be restored elsewhere.</p>
-          <p>If iCloud is unavailable, your local Library remains available and library transfers wait. You can turn it on or off and check sync status anytime in Settings &gt; iCloud Library. Turning it off stops syncing without deleting the local Library or copies already saved in iCloud.</p>
-          <p>Sync may continue for a limited time after you leave the app or lock the device, and iOS may schedule later background opportunities. These opportunities are not continuous or guaranteed. Interrupted transfers resume on a later permitted run; an incomplete file may need to be transferred again.</p>
-          <p>Deletions also sync while sync is enabled and available. iCloud synchronization is separate from device backup and does not provide version history or guarantee recovery of unsynced or deleted items. Manage the app’s iCloud storage in device Settings.</p>
+          <p>Playlist Studio does not require a separate app account. When Sync with iCloud is enabled and iCloud is available, library data, imported audio, saved recordings, playlists, and playlist order sync to your private iCloud database, associated with the iCloud account signed in on your device. This uses your iCloud storage and requires an internet connection and sufficient available storage. A local copy of imported audio and recordings remains available for offline playback. Appearance and playback preferences remain on your device.</p>
+          <p>Sync with iCloud is on by default unless your previously saved choice is off. You can turn it on or off and check sync status anytime using the iCloud button next to Settings or Settings &gt; iCloud Library. Your sync choice is stored separately in your private iCloud database, including while library sync is off, so it can be remembered after reinstalling or changing devices with the same iCloud account. A changed choice must reach iCloud before it can be restored elsewhere. Existing sync choices are preserved when updating. Turning sync off stops library transfers without deleting your local library or copies already saved in iCloud.</p>
+          <p>After reinstalling or changing devices, sign in to the same iCloud account. The app applies your last sync choice saved in iCloud. If it was on, your synced library downloads automatically while the app is open; if it was off, it stays off until you enable Sync with iCloud in iCloud Library. Only data that finished syncing can be restored. If iCloud is unavailable, your local library remains available and library transfers wait until the saved choice can be checked. YouTube entries sync their saved links; temporary YouTube API title caches and thumbnails are not uploaded. Playback continues through YouTube and requires an internet connection.</p>
+          <p>Deletions also sync when Sync with iCloud is enabled and iCloud is available. Uninstalling the app removes its local container according to the operating system’s behavior, but does not delete completed iCloud copies. You can manage the app’s iCloud storage in device Settings. iCloud synchronization is separate from device backup and does not provide version history or recovery of unsynced or deleted items. Apple handles iCloud under its <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Privacy Policy</a>.</p>
 
-          <h3>4. Information the developer may receive</h3>
+          <h3>5. Information the developer may receive</h3>
 
           <p>
             The developer does not receive your in-app library as described
@@ -1140,7 +1254,7 @@
             track you across apps or websites owned by other companies.
           </p>
 
-          <h3>5. This website</h3>
+          <h3>6. This website</h3>
 
           <p>
             This static website does not use an account system, contact form,
@@ -1153,7 +1267,7 @@
             destination’s privacy policy.
           </p>
 
-          <h3>6. How information is shared</h3>
+          <h3>7. How information is shared</h3>
 
           <p>
             We do not disclose your local library to third parties. Information
@@ -1162,15 +1276,15 @@
           </p>
 
           <ul>
+            <li>
+              to <strong>Google/YouTube</strong> for YouTube metadata
+              and playback;
+            </li>
 
             <li>
               to <strong>Apple</strong> for file selection, system media
               features, purchases, restoration, distribution, diagnostics,
               optional private iCloud library synchronization, and platform services;
-            </li>
-
-            <li>
-              to the destination you choose in the native share sheet when you export a file;
             </li>
 
             <li>
@@ -1184,7 +1298,7 @@
           </ul>
 
           <p>
-            Apple, email providers, and website hosts process
+            Apple, Google, YouTube, email providers, and website hosts process
             information under their own terms and privacy policies and may
             process it in countries where they operate. Third parties that receive
             user information through Playlist Studio must provide the same or
@@ -1192,11 +1306,13 @@
             and required by applicable App Store rules and law.
           </p>
 
-          <h3>7. Legal bases</h3>
+          <h3>8. Legal bases</h3>
 
           <p>
             Where laws such as the GDPR require a legal basis, processing may
-            rely on: your consent for camera and microphone access and optional iCloud synchronization; performance of the service you request when you import,
+            rely on: your consent for microphone access and YouTube Services,
+            including link verification, metadata retrieval, and embedded
+            playback; performance of the service you request when you import,
             organize, or play content; legitimate interests in responding to
             support requests and protecting the service; and compliance with
             legal obligations. You may withdraw consent through the controls
@@ -1204,23 +1320,11 @@
             processing.
           </p>
 
-          <h3>8. Retention, backups, and security</h3>
+          <h3>9. Retention, backups, and security</h3>
 
           <p>
-            Local Library information and editable Studio sessions remain on your
-            device. You can delete Library items and playlists in the app.
-            Editable Studio sessions and their source and voice files are stored separately.
-            Deleting a saved Voice-over mix or its Library source removes associated sessions
-            from <strong>Recent Sessions</strong>. Their local source and voice copies are
-            cleaned up the next time you open Voice-over. A session already open in Studio
-            is kept while you work. You can also use <strong>Delete Session</strong> in
-            <strong>Recent Sessions</strong> to remove an editable session and its local files.
-            Removing an item only from a playlist keeps its session. Other Library items and
-            exported files are kept. If cleanup fails, its request is retained for retry;
-            use <strong>Retry Cleanup</strong> or reopen Voice-over.
-            Removing the app removes its local container, including these sessions,
-            according to the operating system’s behavior. The export count
-            is kept in the device Keychain and a private local recovery copy excluded from backups, as described above. iOS or iPadOS backups may retain
+            Local library information remains on your device until you delete
+            the relevant item or remove the app. iOS or iPadOS backups may retain
             app data according to your device and iCloud backup settings; the
             developer cannot access or directly delete those backups. Separately,
             completed copies from optional iCloud sync remain available until
@@ -1246,22 +1350,13 @@
           </p>
 
           <h3 id="privacy-control">
-            9. Your choices and deletion controls
+            10. Your choices and deletion controls
           </h3>
 
           <ul>
             <li>
-              Delete Library files, recordings, saved mixes, and playlists from within Playlist Studio. Library deletions
+              Delete songs and playlists from within Playlist Studio. Deletions
               also sync when Sync with iCloud is enabled and available.
-            </li>
-
-            <li>
-              Use <strong>Delete Session</strong> in <strong>Recent Sessions</strong> to remove
-              an editable session and its local source and voice files. Deleting its saved
-              Library mix or Library source also removes it from Recents and schedules cleanup
-              of those local session copies when Voice-over opens. A session open in Studio
-              is kept while you work. Other Library items and exported files are kept.
-              Deleting a session does not reset the completed Voice-over export count.
             </li>
 
             <li>
@@ -1277,7 +1372,17 @@
             </li>
 
             <li>
-              Revoke camera or microphone access in device Settings.
+              Revoke microphone access in System Settings.
+            </li>
+
+            <li>
+              Turn off <strong>Enable YouTube Services</strong> on Playlist
+              Studio’s Privacy screen to stop new YouTube Data API and
+              embedded-player requests.
+            </li>
+
+            <li>
+              Stop using YouTube features or open YouTube externally instead.
             </li>
 
             <li>
@@ -1287,7 +1392,7 @@
           </ul>
 
           <h3 id="privacy-rights">
-            10. Your privacy rights
+            11. Your privacy rights
           </h3>
 
           <p>
@@ -1315,16 +1420,19 @@
             produces legal or similarly significant effects.
           </p>
 
-          <h3>11. Children’s privacy</h3>
+          <h3>12. Children’s privacy</h3>
 
           <p>
-            Playlist Studio is a general-audience tool for organizing and playing
-            media and creating Voice-over mixes and is not directed to children under 13. We do not knowingly
-            collect personal information from children. If you believe a child sent personal information in a
+            Playlist Studio is a general-audience organization and playback
+            tool and is not directed to children under 13. We do not knowingly
+            collect personal information from children. YouTube videos marked
+            as made for kids are not played in the embedded player and are
+            opened externally, where YouTube’s rules and parental controls
+            apply. If you believe a child sent personal information in a
             support request, contact us so we can delete it.
           </p>
 
-          <h3>12. Changes to this policy</h3>
+          <h3>13. Changes to this policy</h3>
 
           <p>
             We may update this policy when features, providers, or legal
@@ -1333,7 +1441,7 @@
             communicated in the app or App Store listing when appropriate.
           </p>
 
-          <h3>13. Contact</h3>
+          <h3>14. Contact</h3>
 
           <p>
             Email:
@@ -1348,33 +1456,118 @@
     <section id="terms" class="section" aria-labelledby="terms-title">
       <div class="shell legal-layout">
         <div class="sticky-intro">
-          <p class="eyebrow">Last updated November 24, 2026</p>
+          <p class="eyebrow">Last updated November 12, 2026</p>
           <h2 id="terms-title">Terms of Use</h2>
-          <p>Plain-language terms for using Playlist Studio.</p>
+
+          <p>
+            Plain-language terms for using Playlist Studio
+            and its third-party features.
+          </p>
         </div>
+
         <article class="legal-copy">
           <h3>1. Agreement and license</h3>
-          <p>By downloading or using Playlist Studio, you agree to these Terms of Use, the Playlist Studio Privacy Policy, and Apple’s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard Licensed Application End User License Agreement</a>. Subject to those terms, you receive a personal, limited, non-exclusive, non-transferable license to use the app on supported Apple devices you own or control.</p>
+
+          <p>
+            By downloading or using Playlist Studio, you agree to these Terms
+            of Use, the Playlist Studio Privacy Policy, and Apple’s
+            <a
+              href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+              rel="noopener noreferrer"
+            >
+              Standard Licensed Application End User License Agreement
+            </a>.
+            Subject to those terms, you receive a personal, limited, non-exclusive, 
+            non-transferable license to use the app on supported Apple devices you own or
+            control.
+          </p>
+
           <h3>2. Your content and lawful use</h3>
-          <p>You remain responsible for the audio, video, recordings, Voice-over content, titles, and playlists you add, create, or export. Use content only as permitted by applicable law. Do not use Playlist Studio to infringe copyright, privacy, publicity, or other rights; bypass technical restrictions; distribute unlawful material; or interfere with the app.</p>
-          <p>Save Mix and Save &amp; Close save a separate Voice-over mix to Library and its existing originating playlist while preserving the source and retaining the editable local session. Save &amp; Close closes only after saving succeeds. Exporting uses the native share sheet and sends a separate file to the destination you select; it does not save pending edits. You are responsible for choosing an appropriate destination and keeping any additional copies you need. Saving an editable session or exporting a file does not guarantee recovery after the app or local data is removed.</p>
-          <h3>3. Lifetime Pro purchase</h3>
-          <p>The free version supports up to 25 current items in Library and 10 successful Voice-over exports on this device. These limits are independent: reaching the export limit does not prevent use of Library within its limit, and reaching the Library limit does not use any remaining free exports. Saving a mix to Library does not count as an export. Cancelled or failed exports do not use a free export. Deleting items does not reset the export count. Lifetime Pro removes both limits through a one-time, non-consumable in-app purchase, subject to available device storage and normal technical limits. The price and applicable taxes are shown by Apple before purchase and may vary by storefront. Purchases are processed by Apple and are subject to Apple’s applicable terms and policies. Use Restore Purchases with the same Apple ID to restore an eligible purchase.</p>
-          <p>On the free plan, playback of Voice-over mixes is unavailable while iOS detects active screen recording or screen mirroring. This restriction applies in Voice-over, Full Screen, Library, playlists, and Recent Sessions. Playback pauses without deleting your recordings, saved mixes, or edits. Stop screen capture, then press Play to continue. Original media without an added Voice-over, ordinary microphone recordings, and still screenshots are not affected by this restriction. The restriction does not apply with Lifetime Pro.</p>
-          <h3>4. iCloud Library</h3>
-          <p>iCloud sync is optional and off on first use unless your previously saved choice is on. Enable it when you want to sync your Library and use iCloud storage. You can enable or disable it in Settings &gt; iCloud Library. Your sync choice is saved separately in your private iCloud database, including when library sync is off. A changed choice must reach iCloud before it can be restored after reinstalling or changing devices. When enabled and available, it syncs your Library, imported media, recordings, saved Voice-over mixes, and playlists to your private iCloud storage. Editable Recent Sessions and free export usage remain local and are not included in iCloud Library. iCloud sync requires an internet connection and sufficient iCloud storage. After reinstalling or changing devices, use the same iCloud account. The app applies your last sync choice saved in iCloud. If it was on, previously synced data downloads automatically while the app is open; if it was off, it stays off until you enable it. If iCloud is unavailable, your local Library remains available and library transfers wait. Only data that finished syncing can be restored. Turning sync off preserves local data and existing iCloud copies; deletions also sync while enabled. iCloud sync does not provide a version history or guarantee recovery of unsynced or deleted items.</p>
-          <p>Sync may continue for a limited time after you leave the app or lock the device, and iOS may schedule later background sync opportunities. These opportunities are not continuous or guaranteed. Interrupted transfers resume on a later permitted run; an incomplete file may need to be transferred again.</p>
-          <p>Before uninstalling the app or switching devices, check that syncing has finished and keep separate copies of important files. Playlist Studio does not guarantee data recovery, including in the event of iCloud issues or app errors.</p>
+
+          <p>
+            You remain responsible for the audio, recordings, titles, links,
+            and playlists you add. Use content only as permitted by applicable
+            law and by the terms of the relevant service. Do not use Playlist
+            Studio to infringe copyright, privacy, publicity, or other rights; bypass
+            technical restrictions; distribute unlawful material; or interfere
+            with the app or third-party services.
+          </p>
+
+          <h3>3. YouTube</h3>
+
+          <p>
+            YouTube features are provided through YouTube API Services and the
+            official embedded player in Privacy Enhanced Mode. Before the app
+            accesses those services, it asks you to agree to the Privacy Policy
+            and YouTube Terms of Service. You can withdraw that permission from
+            the app’s Privacy screen. By using Playlist Studio’s YouTube features,
+            you agree to be bound by the
+            <a
+              href="https://www.youtube.com/static?template=terms"
+              rel="noopener noreferrer"
+            >
+              YouTube Terms of Service
+            </a>. Google’s handling of information is described in the
+            <a
+              href="https://policies.google.com/privacy"
+              rel="noopener noreferrer"
+            >
+              Google Privacy Policy
+            </a>.
+            
+            Playlist Studio does not download or convert YouTube content. YouTube playback requires an internet connection. We cannot guarantee that YouTube videos will remain available or
+            support embedded playback. Some videos may also be unavailable in your region. YouTube background playback is not supported by Playlist Studio.
+            YouTube may change, restrict, or discontinue its API services or embedded playback.
+          </p>
+
+          <h3>4. Unlimited Library purchase</h3>
+
+          <p>
+            The free Library supports up to 50 songs. Unlimited Library removes that fixed library limit through a one-time, non-consumable in-app purchase, 
+            subject to available device storage and normal technical limits. This purchase does not guarantee the continued availability of YouTube 
+            or any other third-party service. YouTube services are operated independently by YouTube and may change, become restricted, or be discontinued. The price and applicable taxes are shown by Apple before purchase and may vary by storefront. 
+            Purchases are processed by Apple and are subject to Apple’s applicable terms and policies. 
+            Use Restore Purchases with the same Apple ID to restore an eligible purchase.
+          </p>
+
+          <h3>iCloud Library</h3>
+          <p>iCloud sync is optional and on by default unless your previously saved choice is off. You can enable or disable it in Settings &gt; iCloud Library or open that screen using the iCloud button next to Settings. Your sync choice is saved separately in your private iCloud database, including while library sync is off. A changed choice must reach iCloud before it can be restored after reinstalling or changing devices. When enabled and available, sync transfers your library, imported audio, recordings, and playlists to your private iCloud storage. It requires an internet connection and sufficient iCloud storage. After reinstalling or changing devices, use the same iCloud account. The app applies your last sync choice saved in iCloud: if it was on, previously synced data downloads automatically while the app is open; if it was off, it stays off until you enable it. If iCloud is unavailable, your local library remains available and library transfers wait. Only data that finished syncing can be restored. YouTube entries sync their links, not offline copies of YouTube content. Turning sync off stops library transfers and preserves local data and existing iCloud copies; deletions also sync while enabled. iCloud sync does not provide a version history or guarantee recovery of unsynced or deleted items.</p>
+
           <h3>5. Availability and changes</h3>
-          <p>We may modify features for security, legal or compliance requirements, compatibility, technical changes, or changes to Apple services. Where required by law, we will communicate material changes that negatively affect paid functionality, and applicable consumer rights and remedies remain available. Operation may depend on your device, operating system, storage, permissions, internet connection, and Apple services.</p>
+
+          <p>
+            We may modify features for security, legal or compliance requirements,
+            compatibility, technical changes, or changes to third-party services.
+            Where required by law, we will communicate material changes that
+            negatively affect paid functionality, and applicable consumer rights
+            and remedies remain available. Operation may depend on your device,
+            operating system, storage, permissions, internet connection, and
+            third-party services. We do not promise that every external link or
+            third-party item will remain available.
+          </p>
+
           <h3>6. Disclaimer and responsibility</h3>
-          <p>To the extent permitted by law, the app and website are provided “as is” and “as available.” We are not responsible for user-provided content, loss caused by unsupported modifications, or failures outside our reasonable control. Nothing in these terms excludes rights or remedies that cannot legally be excluded under applicable consumer law.</p>
-          <h3>7. Contact and Online Documents</h3>
-          <p>For questions about these Terms, contact us at <a href="mailto:tavistudio@yahoo.com?subject=Playlist%20Studio%20Terms">tavistudio@yahoo.com</a>.</p>
+
+          <p>
+            To the extent permitted by law, the app and website are provided
+            “as is” and “as available.” We are not responsible for third-party
+            content or services, user-provided content, loss caused by
+            unsupported modifications, or failures outside our reasonable
+            control. Nothing in these terms excludes rights or remedies that
+            cannot legally be excluded under applicable consumer law.
+          </p>
+
+          <h3>7. Contact</h3>
+
+          <p>
+            For questions about these Terms, contact us at
+            <a href="mailto:tavistudio@yahoo.com?subject=Playlist%20Studio%20Terms">
+              tavistudio@yahoo.com
+            </a>.
+          </p>
         </article>
       </div>
     </section>
-
   </main>
 
   <footer>
